@@ -4,11 +4,11 @@ You can click the Preview link to take a look at your changes.
 --->
 
 <h1 align="center">Hello 💫, I'm Silas</h1>
-<h3 align="center">A Purdue student and space debris fan</h3><br>
+<h3 align="center">A Purdue Electrical Engineering student and space debris fan</h3><br>
 
 
 
-- 🔭 I’m currently working on: **A space debris removal simulation!**
+- 🔭 I’m currently working on: **A high-volume space debris removal simulation!**
 
 - 🌱 I’m currently learning: **OpenGL!**
 
@@ -33,7 +33,3 @@ You can click the Preview link to take a look at your changes.
 <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-<br><br>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lermonade&theme=dark" alt="lermonade" /></p>
